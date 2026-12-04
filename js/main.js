@@ -344,9 +344,10 @@ if (toggleBtn) {
       portfolio:
         "🚀 Alguns projetos que já desenvolvi:\n\n" +
         "• TranscreveAI — SaaS de transcrição de reuniões com IA (produto próprio)\n" +
-        "• APIs REST em Java com Spring Boot\n" +
-        "• Sites institucionais para clientes\n" +
-        "• Projetos Full Stack com banco de dados\n\n" +
+        "• MoneyX — infraestrutura de pagamentos Pix por API (Java + Spring Boot)\n" +
+        "• Shipfight — competição de programação com testes ocultos em sandbox (Java + Vue)\n" +
+        "• FalaDev — simulador de entrevistas técnicas em inglês com IA (Laravel + Vue)\n" +
+        "• Pulso, Agendly e outras APIs em Java e PHP no GitHub\n\n" +
         "Quer que eu fale mais sobre o TranscreveAI, sobre Java/PHP ou sobre os sites institucionais?",
 
       contact:
@@ -982,6 +983,31 @@ if (toggleBtn) {
   };
 
   const POSTS = [
+    {
+      id: 16,
+      date: "2026-12-04",
+      title: {
+        pt: "Novos projetos no portfólio: MoneyX, Shipfight e FalaDev",
+        en: "New projects in the portfolio: MoneyX, Shipfight and FalaDev"
+      },
+      text: {
+        pt:
+          "Atualizei a seção de projetos com o que venho construindo nos últimos meses.\n" +
+          "MoneyX é uma infraestrutura de pagamentos Pix por API, Shipfight é uma competição de programação com testes ocultos em sandbox e FalaDev é um simulador de entrevistas técnicas em inglês com IA.\n" +
+          "Também entraram o Agendly e a Foco Hotel API, no lado do PHP e Laravel.",
+        en:
+          "I updated the projects section with what I've been building over the last few months.\n" +
+          "MoneyX is a Pix payments infrastructure via API, Shipfight is a coding competition with hidden tests in a sandbox, and FalaDev is an AI-powered English technical interview simulator.\n" +
+          "Agendly and the Foco Hotel API were also added on the PHP and Laravel side."
+      },
+      tags: ["Java", "PHP", "Laravel"],
+      links: [
+        { label: "MoneyX", url: "https://github.com/ArthurCoode/MoneyX" },
+        { label: "Shipfight", url: "https://github.com/ArthurCoode/Shipfight" },
+        { label: "FalaDev", url: "https://github.com/ArthurCoode/FalaDev" }
+      ],
+      image: ""
+    },
         {
       id: 15,
       date: "2026-09-07",

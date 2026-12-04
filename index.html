@@ -104,11 +104,15 @@
                 "@type": "ItemList",
                 "name": "Projetos no GitHub",
                 "itemListElement": [
-                    { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "Pulso — Uptime Monitor", "codeRepository": "https://github.com/ArthurCoode/Pulso", "programmingLanguage": "PHP", "author": { "@id": "https://marquescode.com/#person" } } },
-                    { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareSourceCode", "name": "Users API — CRUD", "codeRepository": "https://github.com/ArthurCoode/CRUD-Basico", "programmingLanguage": "Java", "author": { "@id": "https://marquescode.com/#person" } } },
-                    { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareSourceCode", "name": "Fuel Station Management API", "codeRepository": "https://github.com/ArthurCoode/Posto-Combustivel", "programmingLanguage": "Java", "author": { "@id": "https://marquescode.com/#person" } } },
-                    { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareSourceCode", "name": "Banking System — Java", "codeRepository": "https://github.com/ArthurCoode/Agencia-Bancaria", "programmingLanguage": "Java", "author": { "@id": "https://marquescode.com/#person" } } },
-                    { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareSourceCode", "name": "CRUD de Alimentos", "codeRepository": "https://github.com/ArthurCoode/SistemaCasa", "programmingLanguage": "PHP", "author": { "@id": "https://marquescode.com/#person" } } }
+                    { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "MoneyX — Pix API", "codeRepository": "https://github.com/ArthurCoode/MoneyX", "programmingLanguage": "Java", "author": { "@id": "https://marquescode.com/#person" } } },
+                    { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareSourceCode", "name": "Shipfight", "codeRepository": "https://github.com/ArthurCoode/Shipfight", "programmingLanguage": "Java", "author": { "@id": "https://marquescode.com/#person" } } },
+                    { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareSourceCode", "name": "FalaDev", "codeRepository": "https://github.com/ArthurCoode/FalaDev", "programmingLanguage": "PHP", "author": { "@id": "https://marquescode.com/#person" } } },
+                    { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareSourceCode", "name": "Login & Register API — JWT", "codeRepository": "https://github.com/ArthurCoode/System-Login", "programmingLanguage": "Java", "author": { "@id": "https://marquescode.com/#person" } } },
+                    { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareSourceCode", "name": "API de Agendamento de Horários", "codeRepository": "https://github.com/ArthurCoode/Agendamento-Horario", "programmingLanguage": "Java", "author": { "@id": "https://marquescode.com/#person" } } },
+                    { "@type": "ListItem", "position": 6, "item": { "@type": "SoftwareSourceCode", "name": "Banking System — Java", "codeRepository": "https://github.com/ArthurCoode/Agencia-Bancaria", "programmingLanguage": "Java", "author": { "@id": "https://marquescode.com/#person" } } },
+                    { "@type": "ListItem", "position": 7, "item": { "@type": "SoftwareSourceCode", "name": "Pulso — Uptime Monitor", "codeRepository": "https://github.com/ArthurCoode/Pulso", "programmingLanguage": "PHP", "author": { "@id": "https://marquescode.com/#person" } } },
+                    { "@type": "ListItem", "position": 8, "item": { "@type": "SoftwareSourceCode", "name": "Agendly", "codeRepository": "https://github.com/ArthurCoode/Agendly", "programmingLanguage": "PHP", "author": { "@id": "https://marquescode.com/#person" } } },
+                    { "@type": "ListItem", "position": 9, "item": { "@type": "SoftwareSourceCode", "name": "Foco Hotel API", "codeRepository": "https://github.com/ArthurCoode/desafio-foco-hotel-api", "programmingLanguage": "PHP", "author": { "@id": "https://marquescode.com/#person" } } }
                 ]
             }
         ]
@@ -424,10 +428,10 @@
                 <span class="tag-label" data-en="projects" data-pt="projetos">projetos</span>
                 <h2 class="section-title" data-en="Portfolio" data-pt="Portfólio">Portfólio</h2>
                 <p class="section-kicker"
-                    data-en="A product I own end to end, client websites I've shipped, and Java projects on GitHub."
-                    data-pt="Um produto que sustento de ponta a ponta, sites de clientes que entreguei e projetos em Java no GitHub.">
-                    Um produto que sustento de ponta a ponta, sites de clientes que entreguei e projetos em Java no
-                    GitHub.
+                    data-en="A product I own end to end, plus Java and PHP projects on GitHub, from payment APIs to coding competitions."
+                    data-pt="Um produto que sustento de ponta a ponta e projetos em Java e PHP no GitHub, de APIs de pagamento a competições de código.">
+                    Um produto que sustento de ponta a ponta e projetos em Java e PHP no GitHub, de APIs de pagamento
+                    a competições de código.
                 </p>
             </div>
 
@@ -508,9 +512,105 @@
             </div> -->
 
         
-            <h3 class="sub-title" data-en="Java Projects — GitHub" data-pt="Projetos em Java — GitHub">Projetos em Java — GitHub</h3>
+            <h3 class="sub-title" data-en="Featured Projects — GitHub" data-pt="Projetos em Destaque — GitHub">Projetos em Destaque — GitHub</h3>
 
             <div class="portfolio-container">
+                <div class="portfolio-card">
+                    <div class="portfolio-content">
+                        <h3>MoneyX — Pix API</h3>
+                        <p data-en="Pix payments infrastructure via API, in the style of Stripe and Mercado Pago: idempotent charges, payment state machine, HMAC-signed webhooks with reliable delivery, reconciliation with the provider and a merchant dashboard. CI with unit, integration and E2E tests."
+                            data-pt="Infraestrutura de pagamentos Pix por API, no estilo de Stripe e Mercado Pago: cobranças idempotentes, máquina de estados do pagamento, webhooks assinados com HMAC e entrega confiável, conciliação com o provedor e painel do comerciante. CI com testes unitários, de integração e E2E.">
+                            Infraestrutura de pagamentos Pix por API, no estilo de Stripe e Mercado Pago: cobranças
+                            idempotentes, máquina de estados do pagamento, webhooks assinados com HMAC e entrega
+                            confiável, conciliação com o provedor e painel do comerciante. CI com testes unitários, de
+                            integração e E2E.
+                        </p>
+                        <div class="featured-meta">
+                            <span>Java 25</span>
+                            <span>Spring Boot 4</span>
+                            <span>PostgreSQL</span>
+                            <span>Redis</span>
+                            <span>Next.js</span>
+                        </div>
+                        <a href="https://github.com/ArthurCoode/MoneyX" target="_blank" rel="noopener"
+                            class="btn-project" data-en="View on GitHub" data-pt="Ver no GitHub">Ver no GitHub →</a>
+                    </div>
+                </div>
+
+                <div class="portfolio-card">
+                    <div class="portfolio-content">
+                        <h3>Shipfight</h3>
+                        <p data-en="Software-building competition: players evolve a small project over 3 timed rounds, scored by hidden tests inside a gVisor sandbox. Daily challenges in 5 languages, submission via Git repository and 1v1 duels with Glicko-2 rating."
+                            data-pt="Competição de construção de software: o jogador evolui um projeto em 3 rodadas cronometradas, avaliadas por testes ocultos num sandbox com gVisor. Desafios diários em 5 linguagens, envio por repositório Git e duelo 1v1 com rating Glicko-2.">
+                            Competição de construção de software: o jogador evolui um projeto em 3 rodadas
+                            cronometradas, avaliadas por testes ocultos num sandbox com gVisor. Desafios diários em 5
+                            linguagens, envio por repositório Git e duelo 1v1 com rating Glicko-2.
+                        </p>
+                        <div class="featured-meta">
+                            <span>Java 21</span>
+                            <span>Spring Boot 3</span>
+                            <span>PostgreSQL</span>
+                            <span>Docker + gVisor</span>
+                            <span>Vue 3</span>
+                        </div>
+                        <a href="https://github.com/ArthurCoode/Shipfight" target="_blank" rel="noopener"
+                            class="btn-project" data-en="View on GitHub" data-pt="Ver no GitHub">Ver no GitHub →</a>
+                    </div>
+                </div>
+
+                <div class="portfolio-card">
+                    <div class="portfolio-content">
+                        <h3>FalaDev</h3>
+                        <p data-en="Voice-based technical interview simulator in English for Brazilian developers: an AI interviewer and evaluator powered by Claude, a spaced-repetition study track and coding challenges in 7 languages, graded on the server inside isolated Docker containers."
+                            data-pt="Simulador de entrevistas técnicas em inglês, por voz, para devs brasileiros: entrevistador e avaliador com IA (Claude), trilha de estudos com revisão espaçada e desafios de código em 7 linguagens, corrigidos no servidor em contêineres Docker isolados.">
+                            Simulador de entrevistas técnicas em inglês, por voz, para devs brasileiros: entrevistador e
+                            avaliador com IA (Claude), trilha de estudos com revisão espaçada e desafios de código em 7
+                            linguagens, corrigidos no servidor em contêineres Docker isolados.
+                        </p>
+                        <div class="featured-meta">
+                            <span>Laravel 13</span>
+                            <span>Vue 3 + Inertia</span>
+                            <span>PostgreSQL</span>
+                            <span>Claude API</span>
+                            <span>Docker</span>
+                        </div>
+                        <a href="https://github.com/ArthurCoode/FalaDev" target="_blank" rel="noopener"
+                            class="btn-project" data-en="View on GitHub" data-pt="Ver no GitHub">Ver no GitHub →</a>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="sub-title" data-en="Java & Spring Boot Projects — GitHub" data-pt="Projetos em Java & Spring Boot — GitHub">Projetos em Java & Spring Boot — GitHub</h3>
+
+            <div class="portfolio-container">
+                <div class="portfolio-card">
+                    <div class="portfolio-content">
+                        <h3>Login & Register API — JWT</h3>
+                        <p data-en="Authentication API with Spring Security and JWT: user registration and login, token generation and validation on protected endpoints, BCrypt password hashing and stateless authentication in a layered architecture."
+                            data-pt="API de autenticação com Spring Security e JWT: cadastro e login de usuários, geração e validação de token nos endpoints protegidos, senhas com BCrypt e autenticação stateless em arquitetura em camadas.">
+                            API de autenticação com Spring Security e JWT: cadastro e login de usuários, geração e
+                            validação de token nos endpoints protegidos, senhas com BCrypt e autenticação stateless em
+                            arquitetura em camadas.
+                        </p>
+                        <a href="https://github.com/ArthurCoode/System-Login" target="_blank" rel="noopener"
+                            class="btn-project" data-en="View on GitHub" data-pt="Ver no GitHub">Ver no GitHub →</a>
+                    </div>
+                </div>
+
+                <div class="portfolio-card">
+                    <div class="portfolio-content">
+                        <h3 data-en="Appointment Scheduling API" data-pt="API de Agendamento de Horários">API de Agendamento de Horários</h3>
+                        <p data-en="REST API with Java 21 and Spring Boot for service scheduling: create, list by date, update and delete appointments, with a business rule that prevents two bookings of the same service within one hour."
+                            data-pt="API REST com Java 21 e Spring Boot para agendamento de serviços: criar, listar por data, atualizar e excluir agendamentos, com regra de negócio que impede dois horários do mesmo serviço no intervalo de uma hora.">
+                            API REST com Java 21 e Spring Boot para agendamento de serviços: criar, listar por data,
+                            atualizar e excluir agendamentos, com regra de negócio que impede dois horários do mesmo
+                            serviço no intervalo de uma hora.
+                        </p>
+                        <a href="https://github.com/ArthurCoode/Agendamento-Horario" target="_blank" rel="noopener"
+                            class="btn-project" data-en="View on GitHub" data-pt="Ver no GitHub">Ver no GitHub →</a>
+                    </div>
+                </div>
+
                 <div class="portfolio-card">
                     <div class="portfolio-content">
                         <h3>Banking System — Java</h3>
@@ -520,33 +620,6 @@
                             orientada a objetos, lógica de negócio e operações bancárias básicas.
                         </p>
                         <a href="https://github.com/ArthurCoode/Agencia-Bancaria" target="_blank" rel="noopener"
-                            class="btn-project" data-en="View on GitHub" data-pt="Ver no GitHub">Ver no GitHub →</a>
-                    </div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-content">
-                        <h3>Users API — CRUD</h3>
-                        <p data-en="RESTful API developed in Java with Spring Boot, implementing complete CRUD operations for user management using JPA, H2 database and clean architecture."
-                            data-pt="API REST desenvolvida em Java com Spring Boot, implementando operações completas de CRUD para gerenciamento de usuários, utilizando JPA, banco H2 e arquitetura organizada.">
-                            API REST desenvolvida em Java com Spring Boot, implementando operações completas de CRUD
-                            para gerenciamento de usuários, utilizando JPA, banco H2 e arquitetura organizada.
-                        </p>
-                        <a href="https://github.com/ArthurCoode/CRUD-Basico" target="_blank" rel="noopener"
-                            class="btn-project" data-en="View on GitHub" data-pt="Ver no GitHub">Ver no GitHub →</a>
-                    </div>
-                </div>
-
-                <div class="portfolio-card">
-                    <div class="portfolio-content">
-                        <h3>Fuel Station Management API</h3>
-                        <p data-en="RESTful API developed in Java for fuel station management, allowing registration of pumps, fuel types and refueling records, with data persistence in a relational database."
-                            data-pt="API REST desenvolvida em Java para o gerenciamento de um posto de combustível, permitindo o cadastro de bombas, tipos de combustível e registros de abastecimento, com persistência em banco de dados relacional.">
-                            API REST desenvolvida em Java para o gerenciamento de um posto de combustível, permitindo
-                            o cadastro de bombas, tipos de combustível e registros de abastecimento, com persistência
-                            em banco de dados relacional.
-                        </p>
-                        <a href="https://github.com/ArthurCoode/Posto-Combustivel" target="_blank" rel="noopener"
                             class="btn-project" data-en="View on GitHub" data-pt="Ver no GitHub">Ver no GitHub →</a>
                     </div>
                 </div>
@@ -572,14 +645,29 @@
 
                 <div class="portfolio-card">
                     <div class="portfolio-content">
-                        <h3 data-en="CRUD de Alimentos" data-pt="CRUD de Alimentos">CRUD de Alimentos
-                        </h3>
-                        <p data-en="Food management system developed with PHP and Laravel, featuring a REST API and CRUD operations for creating, editing, deleting and listing food items. Frontend developed with JavaScript and Blade."
-                            data-pt="Sistema de gerenciamento de alimentos desenvolvido com PHP e Laravel, com API REST e operações CRUD para criar, editar, excluir e listar alimentos. Frontend desenvolvido com JavaScript e Blade.">
-                            Sistema de gerenciamento de alimentos desenvolvido com PHP e Laravel, com API REST e
-                            operações CRUD para criar, editar, excluir e listar alimentos. Frontend desenvolvido com
-                            JavaScript e Blade.</p>
-                        <a href="https://github.com/ArthurCoode/SistemaCasa" target="_blank" rel="noopener"
+                        <h3>Agendly</h3>
+                        <p data-en="Online booking system for service businesses (barbershops, salons, studios) with Laravel and Filament. Customers book without an account and get a secret link to cancel; slots are computed in real time from working hours, time off and existing bookings, with overlap protection."
+                            data-pt="Sistema de agendamento online para negócios de serviço (barbearia, salão, estúdio) com Laravel e Filament. O cliente agenda sem criar conta e recebe um link secreto para cancelar; os horários são calculados em tempo real a partir da jornada, folgas e agendamentos, com proteção contra sobreposição.">
+                            Sistema de agendamento online para negócios de serviço (barbearia, salão, estúdio) com
+                            Laravel e Filament. O cliente agenda sem criar conta e recebe um link secreto para cancelar;
+                            os horários são calculados em tempo real a partir da jornada, folgas e agendamentos, com
+                            proteção contra sobreposição.
+                        </p>
+                        <a href="https://github.com/ArthurCoode/Agendly" target="_blank" rel="noopener"
+                            class="btn-project" data-en="View on GitHub" data-pt="Ver no GitHub">Ver no GitHub →</a>
+                    </div>
+                </div>
+
+                <div class="portfolio-card">
+                    <div class="portfolio-content">
+                        <h3>Foco Hotel API</h3>
+                        <p data-en="REST API in Laravel for managing hotels, rooms, bookings and payments, built as a technical challenge: idempotent XML import via Artisan and Scheduler, availability control, coupons, Sanctum authentication, OpenAPI docs, automated tests and Docker."
+                            data-pt="API REST em Laravel para gestão de hotéis, quartos, reservas e pagamentos, feita como desafio técnico: importação idempotente de XML via Artisan e Scheduler, controle de disponibilidade, cupons, autenticação com Sanctum, documentação OpenAPI, testes automatizados e Docker.">
+                            API REST em Laravel para gestão de hotéis, quartos, reservas e pagamentos, feita como desafio
+                            técnico: importação idempotente de XML via Artisan e Scheduler, controle de disponibilidade,
+                            cupons, autenticação com Sanctum, documentação OpenAPI, testes automatizados e Docker.
+                        </p>
+                        <a href="https://github.com/ArthurCoode/desafio-foco-hotel-api" target="_blank" rel="noopener"
                             class="btn-project" data-en="View on GitHub" data-pt="Ver no GitHub">Ver no GitHub →</a>
                     </div>
                 </div>
